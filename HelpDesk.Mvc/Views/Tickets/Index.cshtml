@@ -1,0 +1,41 @@
+﻿@model List<HelpDesk.Mvc.Models.TicketViewModel>
+@{
+    ViewData["Title"] = "Tickets";
+}
+
+<div class="page-header">
+    <h1>Help Desk Tickets</h1>
+    <a class="btn btn-primary" asp-action="Create">+ New Ticket</a>
+</div>
+
+<table class="ticket-table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Title</th>
+            <th>Priority</th>
+            <th>Status</th>
+            <th>Raised By</th>
+            <th>Created</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var ticket in Model)
+        {
+            <tr>
+                <td>@ticket.Id</td>
+                <td>@ticket.Title</td>
+                <td><span class="badge priority-@ticket.Priority.ToLower()">@ticket.Priority</span></td>
+                <td><span class="badge status-@ticket.Status.ToLower().Replace(" ", "-")">@ticket.Status</span></td>
+                <td>@ticket.RaisedBy</td>
+                <td>@ticket.CreatedDate.ToString("dd MMM yyyy")</td>
+                <td class="actions">
+                    <a asp-action="Details" asp-route-id="@ticket.Id">View</a>
+                    <a asp-action="Edit" asp-route-id="@ticket.Id">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@ticket.Id" class="danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

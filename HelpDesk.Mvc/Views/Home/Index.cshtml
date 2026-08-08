@@ -1,0 +1,31 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="hero">
+    <h1>Welcome to HelpDesk.Mvc</h1>
+    <p class="hero-subtitle">
+        Your central place to log, track, and resolve support tickets — fast.
+    </p>
+    <a class="btn btn-primary btn-lg" asp-controller="Tickets" asp-action="Index">
+        View All Tickets
+    </a>
+    <a class="btn btn-outline btn-lg" asp-controller="Tickets" asp-action="Create">
+        + Raise a Ticket
+    </a>
+</div>
+
+<div class="feature-grid">
+    <div class="feature-card">
+        <h3>Track Everything</h3>
+        <p>See every open, in-progress, and closed ticket in one place.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Prioritize What Matters</h3>
+        <p>Flag urgent issues as High priority so nothing slips through.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Stay Accountable</h3>
+        <p>Every ticket tracks who raised it and when it was created.</p>
+    </div>
+</div>

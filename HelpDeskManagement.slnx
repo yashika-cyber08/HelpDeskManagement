@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HelpDesk.Api/HelpDesk.Api.csproj" />
+  <Project Path="HelpDesk.Mvc/HelpDesk.Mvc.csproj" Id="b171ace1-fc08-4111-85f1-9b9c0fc4561a" />
+  <Project Path="HelpDesk.Tests/HelpDesk.Tests.csproj" Id="98a39577-16b2-4a48-bb7e-fe225add7cb0" />
+</Solution>

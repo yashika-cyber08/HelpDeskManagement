@@ -1,0 +1,24 @@
+﻿@model HelpDesk.Mvc.Models.TicketViewModel
+@{
+    ViewData["Title"] = "Ticket Details";
+}
+
+<h1>Ticket #@Model.Id</h1>
+
+<dl class="ticket-details">
+    <dt>Title</dt>
+    <dd>@Model.Title</dd>
+    <dt>Description</dt>
+    <dd>@Model.Description</dd>
+    <dt>Priority</dt>
+    <dd><span class="badge priority-@Model.Priority.ToLower()">@Model.Priority</span></dd>
+    <dt>Status</dt>
+    <dd><span class="badge status-@Model.Status.ToLower().Replace(" ", "-")">@Model.Status</span></dd>
+    <dt>Raised By</dt>
+    <dd>@Model.RaisedBy</dd>
+    <dt>Created Date</dt>
+    <dd>@Model.CreatedDate.ToString("dd MMM yyyy, hh:mm tt")</dd>
+</dl>
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+<a asp-action="Index" class="btn btn-secondary">Back to List</a>
