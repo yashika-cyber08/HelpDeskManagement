@@ -1,5 +1,27 @@
-/* ===== Blue Theme — Home Page ===== */
+/* ===== Blue Theme — Base ===== */
 
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #2d2d2d;
+    margin: 0;
+}
+
+/* ===== Navbar ===== */
+
+.navbar, header.navbar {
+    background-color: #2563eb !important;
+}
+
+    .navbar-brand, .navbar a, .navbar .nav-link {
+        color: #fff !important;
+    }
+
+        .navbar a:hover, .navbar .nav-link:hover {
+            color: #dbeafe !important;
+        }
+
+/* ===== Hero Section ===== */
 .hero {
     background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
     color: #fff;
@@ -63,3 +85,186 @@
         font-size: 0.92rem;
         margin: 0;
     }
+
+/* ===== Page Header ===== */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 24px 0 16px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    color: #1f2937;
+}
+
+/* ===== Ticket Table ===== */
+
+.ticket-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+    .ticket-table th, .ticket-table td {
+        padding: 12px 16px;
+        text-align: left;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .ticket-table th {
+        background-color: #1f2937;
+        color: #fff;
+        font-weight: 600;
+    }
+
+    .ticket-table tr:hover {
+        background-color: #f9fafb;
+    }
+
+/* ===== Badges (Priority / Status) ===== */
+/* !important added to guard against Bootstrap's .badge defaults overriding these */
+
+.badge {
+    display: inline-block;
+    padding: 4px 10px !important;
+    border-radius: 12px !important;
+    font-size: 0.8rem !important;
+    font-weight: 600 !important;
+    color: #fff !important;
+}
+
+.priority-low {
+    background-color: #10b981 !important;
+}
+
+.priority-medium {
+    background-color: #f59e0b !important;
+}
+
+.priority-high {
+    background-color: #ef4444 !important;
+}
+
+.status-open {
+    background-color: #3b82f6 !important;
+}
+
+.status-in-progress {
+    background-color: #8b5cf6 !important;
+}
+
+.status-closed {
+    background-color: #6b7280 !important;
+}
+
+/* ===== Actions ===== */
+
+.actions a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+}
+
+    .actions a.danger {
+        color: #ef4444;
+    }
+
+/* ===== Buttons ===== */
+
+.btn {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: #fff;
+}
+
+.btn-secondary {
+    background-color: #e5e7eb;
+    color: #1f2937;
+    margin-left: 8px;
+}
+
+.btn-danger {
+    background-color: #ef4444;
+    color: #fff;
+}
+
+/* ===== Forms ===== */
+
+.ticket-form {
+    max-width: 600px;
+    background: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 600;
+    }
+
+.form-control {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+}
+
+.field-validation {
+    color: #ef4444;
+    font-size: 0.85rem;
+}
+
+.validation-summary {
+    color: #ef4444;
+    margin-bottom: 12px;
+}
+
+/* ===== Details / Delete Pages ===== */
+
+.ticket-details {
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    max-width: 500px;
+}
+
+    .ticket-details dt {
+        font-weight: 600;
+        color: #6b7280;
+        margin-top: 10px;
+    }
+
+    .ticket-details dd {
+        margin: 0 0 6px;
+    }
+
+.warning-text {
+    color: #ef4444;
+    font-weight: 500;
+}
